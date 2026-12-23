@@ -125,6 +125,7 @@
 
 /* Begin PBXFileReference section */
 		C04A00012FF0000000000003 /* routes.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = routes.js; path = ../../../routes.js; sourceTree = "<group>"; };
+		C04A00012FF0000000000004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		FB6A6CD82A595D2500636A10 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = ../Base.lproj/Main.html; sourceTree = "<group>"; };
 		FB6A6CD92A595D2500636A10 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
 		FB6A6CDA2A595D2500636A10 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
@@ -309,6 +310,7 @@
 				FB6A6D012A595D2600636A10 /* AppDelegate.swift */,
 				FB6A6D032A595D2600636A10 /* Main.storyboard */,
 				FB6A6D062A595D2600636A10 /* Comments Owl for Hacker News.entitlements */,
+				C04A00012FF0000000000004 /* Info.plist */,
 			);
 			path = "macOS (App)";
 			sourceTree = "<group>";
@@ -953,6 +955,7 @@
 				DEVELOPMENT_TEAM = 2RDKJDLNY8;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Comments Owl for Hacker News Dev";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
@@ -987,6 +990,7 @@
 				DEVELOPMENT_TEAM = 2RDKJDLNY8;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Comments Owl for Hacker News";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
