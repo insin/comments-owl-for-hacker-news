@@ -1,0 +1,17 @@
+{
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{fe5c37b2-15f8-4d14-8154-013939b935a3}"
+    },
+    "gecko_android": {
+      "strict_min_version": "113.0"
+    }
+  },
+  "browser_action": {
+    "browser_style": true
+  },
+  "options_ui": {
+    "browser_style": true,
+    "chrome_style": false
+  }
+}

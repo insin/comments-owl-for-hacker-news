@@ -1,5 +1,7 @@
 .DS_Store
+.scratch
 /manifest.json
 browser_action.html
+dist/
 node_modules/
 web-ext-artifacts/

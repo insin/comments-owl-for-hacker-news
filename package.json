@@ -1,44 +1,23 @@
 {
   "scripts": {
-    "create-browser-action": "node ./scripts/create-browser-action.js",
-    "watch-options-html": "npx -y chokidar-cli options.html -c \"npm run create-browser-action\" --initial",
-    "release": "node ./scripts/release.js",
-    "typecheck": "npx --yes -p typescript tsc -p jsconfig.json --noEmit && npx --yes -p typescript tsc -p scripts/jsconfig.json --noEmit",
-    "prebuild": "npm run create-browser-action",
-    "build": "node ./scripts/build.js",
-    "build-mv2": "node ./scripts/build.js 2",
-    "build-mv3": "node ./scripts/build.js 3",
-    "lint-mv2": "npm run copy-mv2 && web-ext lint",
-    "lint-mv3": "npm run copy-mv3 && web-ext lint",
-    "copy-mv2": "node ./scripts/copy.js manifest.mv2.json manifest.json",
-    "copy-mv3": "node ./scripts/copy.js manifest.mv3.json manifest.json"
-  },
-  "webExt": {
-    "ignoreFiles": [
-      "**/*",
-      "!_locales",
-      "!_locales/**",
-      "!icons",
-      "!icons/icon{16,32,48,64,96,128}.png",
-      "!background.js",
-      "!browser_action.html",
-      "!content.js",
-      "!LICENSE",
-      "!manifest.json",
-      "!NOTICE",
-      "!options.css",
-      "!options.html",
-      "!options.js",
-      "!routes.js",
-      "!settings.js",
-      "!storage.js",
-      "!style.css"
-    ]
+    "dev:options": "soext preview options",
+    "dev:safari": "soext safari",
+    "dev:safari:ios": "soext safari ios",
+    "create-browser-action": "soext popup",
+    "watch-options-html": "soext popup --watch",
+    "release": "soext version",
+    "typecheck": "npx --yes -p typescript tsc -p jsconfig.json --noEmit",
+    "build": "soext build",
+    "build-zips": "soext build --zips",
+    "build-mv2": "soext build --mv 2",
+    "build-mv3": "soext build --mv 3",
+    "build-safari": "soext build --safari",
+    "clean": "soext clean",
+    "copy-mv2": "soext prepare --mv 2",
+    "copy-mv3": "soext prepare --mv 3"
   },
   "devDependencies": {
-    "@types/chrome": "0.x",
-    "@types/node": "25.x",
-    "semver": "7.x",
-    "web-ext": "7.x"
+    "@soitis/soext": "0.0.4",
+    "@types/chrome": "0.x"
   }
 }
